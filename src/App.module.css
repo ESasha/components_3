@@ -1,0 +1,43 @@
+.wrapper {
+  width: 220px;
+  padding: 15px;
+  margin: 40px auto;
+  background: #222;
+  border-radius: 12px;
+}
+
+.display {
+  background: #333;
+  color: #fff;
+  padding: 15px;
+  font-size: 22px;
+  text-align: right;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  min-height: 35px;
+}
+
+.result {
+  color: #4dff4d; /* цвет результата */
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  width: 45px;
+  height: 45px;
+  border: none;
+  background: #444;
+  color: white;
+  font-size: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #555;
+}
